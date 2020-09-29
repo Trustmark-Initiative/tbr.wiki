@@ -1,5 +1,7 @@
 > This page is part of the [TBR User Guide](https://github.com/Trustmark-Initiative/tbr/wiki).
 
+> **NOTE**: The TBR is not yet ready for operational use. We expect to release TBR 1.0 for operational use in early 2021.
+
 ***
 
 The [_Trustmark Binding Registry_ (TBR)](https://github.com/Trustmark-Initiative/tbr) is an open source software tool that can be used to  publish "bindings" between trustmarks and the endpoints that information sharing systems use to communicate with other systems. Typically, these system endpoints are represented using metadata objects called "endpoint descriptors" or similar terminology. You can deploy an instance of the TBR at a public-facing location, so that stakeholders in your community can view and use the bindings that you have published. You can also deploy a TBR for personal, non-public use on a workstation or laptop.
