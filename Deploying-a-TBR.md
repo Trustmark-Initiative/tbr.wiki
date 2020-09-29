@@ -12,7 +12,7 @@ You can deploy a TBR instance directly from the [TBR source code](https://github
 
 ### Deploying a TBR the Easy Way Using Docker
 
-A much easier option is to deploy a TBR using the [Trustmark Tools Deployer](https://github.com/Trustmark-Initiative/trustmark-tools-deploy). It enables you to deploy a TAT in just a few steps, using the [Docker](https://www.docker.com/) virtualization platform. We believe this is the best option for most TBR users. This option is suitable for all deployment use cases, from deployment of a public-facing TBR by a system administrator in a data center to setting up a private, one-person TBR on your laptop. Please see the [Trustmark Tools Deployer Tutorial](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki) for more information about this option.
+A much easier option is to deploy a TBR using the [Trustmark Tools Deployer](https://github.com/Trustmark-Initiative/trustmark-tools-deploy). It enables you to deploy a TBR in just a few steps, using the [Docker](https://www.docker.com/) virtualization platform. We believe this is the best option for most TBR users. This option is suitable for all deployment use cases, from deployment of a public-facing TBR by a system administrator in a data center to setting up a private, one-person TBR on your laptop. Please see the [Trustmark Tools Deployer Tutorial](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki) for more information about this option.
 
 ***
 
