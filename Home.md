@@ -4,4 +4,4 @@
 1. [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts)
 1. [Deploying a TBR](Deploying-a-TBR)
 1. [Adding Organizations](adding-organizations)
-1. [Adding Systems](adding-systems)
+1. [Adding and Managing Systems](systems)
